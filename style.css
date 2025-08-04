@@ -1,0 +1,43 @@
+/* Apply basic font, background color, padding and centering */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f2f2f2;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Weather card styling for neat display */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* subtle shadow effect */
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 400px;
+}
+
+/* Styling for the input box */
+input[type="text"] {
+  width: 80%;
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* Style the button for fetching weather */
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  background-color: #007bff; /* blue background */
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Change button background on hover */
+button:hover {
+  background-color: #0056b3;
+}
